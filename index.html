@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio Website - Frontend Developer & UI/UX Designer">
+    <meta name="keywords" content="portfolio, web developer, frontend, UI/UX, javascript, html, css">
+    <meta name="author" content="John Doe">
+    <meta property="og:title" content="John Doe - Portfolio">
+    <meta property="og:description" content="Professional Portfolio of a Frontend Developer">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://yourportfolio.com">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <title>Brak Rathana| Portfolio</title>
+    <link rel="stylesheet" href="style ani.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="scrip.js">
+    <link rel="stylesheet" href="tele.js">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourportfolio.com">
+</head>
+<body>
+    <!-- Skip to Content (Accessibility) -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    
+    <!-- Loading Bar -->
+    <div id="loading-bar"></div>
+    
+    <!-- ==================== NAVIGATION ==================== -->
+    <header class="navbar" role="banner">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#home" class="logo" aria-label="Home">
+                <span class="logo-text">BR</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-menu" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active" data-nav="home">
+                            <span class="nav-number">01.</span>
+                            <span class="nav-text">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link" data-nav="about">
+                            <span class="nav-number">02.</span>
+                            <span class="nav-text">About Me</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resume" class="nav-link" data-nav="resume">
+                            <span class="nav-number">03.</span>
+                            <span class="nav-text">Resume</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials" class="nav-link" data-nav="testimonials">
+                            <span class="nav-number">04.</span>
+                            <span class="nav-text">Testimonials</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-nav="contact">
+                            <span class="nav-number">05.</span>
+                            <span class="nav-text">Contact Me</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Right Side Controls -->
+            <div class="nav-controls">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon sun" aria-hidden="true">☀️</span>
+                    <span class="theme-icon moon" aria-hidden="true">🌙</span>
+                </button>
+                
+                <!-- Resume Download -->
+                <a href="assets/resume.pdf" download class="btn btn-sm btn-outline" aria-label="Download resume">
+                    <i class="fas fa-download"></i> Resume
+                </a>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+                <li><a href="#resume" class="mobile-nav-link">Resume</a></li>
+                <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main id="main-content">
+        
+        <!-- ========== HERO SECTION ========== -->
+        <section id="home" class="hero section" aria-label="Introduction">
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Greeting -->
+                    <div class="hero-greeting">
+                        <span class="wave" role="img" aria-label="waving hand">👋</span>
+                        <span class="greeting-text">Hi, my name is</span>
+            
+    
+                    </div>
+                    
+                    <!-- Name -->
+                    <h1 class="hero-title">
+                        <span class="title-first">Brak</span>
+                        <span class="title-last">Rathana</span>
+                    </h1>
+                    
+                    <!-- Subtitle with typing effect -->
+                    <h2 class="hero-subtitle">
+                        I build <span class="typing-text" id="typingText"></span>
+                        <span class="cursor" aria-hidden="true">|</span>
+                    </h2>
+                    
+                    <!-- Description -->
+                    <div class="hero-description">
+                        <p>
+                            I'm a <strong class="highlight">Frontend Developer</strong> specializing in creating exceptional 
+                            digital experiences. Currently focused on building accessible, 
+                            human-centered products at <span class="company">InnovateTech</span>.
+                        </p>
+                    </div>
+                    
+                    <!-- Call to Action -->
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="hero-social">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://codepen.io" target="_blank" rel="noopener noreferrer" aria-label="CodePen">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <a href="#about" class="scroll-down" aria-label="Scroll down">
+                        <span class="scroll-text">Scroll down</span>
+                        <div class="scroll-line">
+                            <div class="scroll-dot"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section id="about" class="about section" aria-label="About me">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">01.</span>
+                        About Me
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-content">
+                    <!-- Left: Text Content -->
+                    <div class="about-text">
+                        <div class="about-intro">
+                            <p>
+                                Hello! I'm Rathana, a <strong>Frontend Developer</strong> based in San Francisco, CA.
+                                I enjoy creating things that live on the internet, whether that be 
+                                websites, applications, or anything in between.
+                            </p>
+                            <p>
+                                My journey in web development started back in 2024 when I decided 
+                                to try editing custom Tumblr themes — turns out hacking together 
+                                a custom reblog button taught me a lot about HTML & CSS!
+                            </p>
+                            <p>
+                                Fast-forward to today, and I've had the privilege of working at 
+                                <span class="highlight">an advertising agency</span>, 
+                                <span class="highlight">a start-up</span>, 
+                                <span class="highlight">a huge corporation</span>, and 
+                                <span class="highlight">a student-led design studio</span>.
+                            </p>
+                            <p>
+                                My main focus these days is building accessible, inclusive products 
+                                and digital experiences at <span class="highlight">InnovateTech</span> 
+                                for a variety of clients.
+                            </p>
+                        </div>
+                        
+                        <!-- Skills -->
+                        <div class="skills-container">
+                            <h3 class="skills-title">Technologies I've been working with:</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">JavaScript (ES6+)</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">React</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">TypeScript</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">Next.js</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">Node.js</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">GraphQL</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">Tailwind CSS</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-icon">▹</span>
+                                    <span class="skill-name">Figma</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Image -->
+                    <div class="about-image">
+                        <div class="image-wrapper">
+                        <img src="pic.jpg" alt="">
+                            <div class="image-frame">
+            
+                            </div>
+                            <div class="image-overlay">
+                            
+                                <div class="overlay-content">
+            
+                                    <span class="overlay-text">I'm</span>
+                                    <span class="overlay-project">Brak Rathana</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== RESUME SECTION ========== -->
+        <section id="resume" class="resume section" aria-label="Resume">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">02.</span>
+                        Resume
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <!-- Resume Tabs -->
+                <div class="resume-tabs" role="tablist">
+                    <button class="tab-btn active" data-tab="experience" role="tab" aria-selected="true">
+                        Experience
+                    </button>
+                    <button class="tab-btn" data-tab="education" role="tab" aria-selected="false">
+                        Education
+                    </button>
+                    <button class="tab-btn" data-tab="skills" role="tab" aria-selected="false">
+                        Skills
+                    </button>
+                </div>
+                
+                <!-- Experience Tab -->
+                <div class="tab-content active" id="experience" role="tabpanel">
+                    <div class="timeline">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2021 - Present</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Senior Frontend Developer</h3>
+                                <span class="timeline-company">InnovateTech · Full-time</span>
+                                <p class="timeline-description">
+                                    Lead frontend development for multiple client projects, 
+                                    implementing modern JavaScript frameworks and optimizing 
+                                    performance to achieve 95+ Lighthouse scores.
+                                </p>
+                                <div class="timeline-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">TypeScript</span>
+                                    <span class="tag">Next.js</span>
+                                    <span class="tag">GraphQL</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2019 - 2021</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Frontend Developer</h3>
+                                <span class="timeline-company">TechSolutions Inc. · Full-time</span>
+                                <p class="timeline-description">
+                                    Developed responsive web applications using React and Vue.js, 
+                                    collaborated with UX designers to implement pixel-perfect designs, 
+                                    and mentored junior developers.
+                                </p>
+                                <div class="timeline-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">Vue.js</span>
+                                    <span class="tag">Redux</span>
+                                    <span class="tag">SASS</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2017 - 2019</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Junior Web Developer</h3>
+                                <span class="timeline-company">Digital Agency · Full-time</span>
+                                <p class="timeline-description">
+                                    Built and maintained websites for various clients using WordPress, 
+                                    HTML5, CSS3, and JavaScript. Implemented responsive designs and 
+                                    optimized site performance.
+                                </p>
+                                <div class="timeline-tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">WordPress</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education Tab -->
+                <div class="tab-content" id="education" role="tabpanel" hidden>
+                    <div class="timeline">
+                        <!-- Education Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2013 - 2017</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+                                <span class="timeline-company">Stanford University</span>
+                                <p class="timeline-description">
+                                    Graduated with honors. Focused on web technologies, 
+                                    human-computer interaction, and software engineering.
+                                </p>
+                                <div class="timeline-tags">
+                                    <span class="tag">GPA: 3.8/4.0</span>
+                                    <span class="tag">Graduated Magna Cum Laude</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Education Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2020</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">Advanced React Patterns</h3>
+                                <span class="timeline-company">Frontend Masters</span>
+                                <p class="timeline-description">
+                                    Completed advanced course on React patterns, performance optimization, 
+                                    and state management strategies.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills Tab -->
+                <div class="tab-content" id="skills" role="tabpanel" hidden>
+                    <div class="skills-visualization">
+                        <!-- Skill 1 -->
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-level" data-level="95"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 2 -->
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 3 -->
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">TypeScript</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 4 -->
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Next.js</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skill 5 -->
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-level" data-level="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Download Resume Button -->
+                <div class="resume-actions">
+                    <a href="assets/resume.pdf" download class="btn btn-download">
+                        <i class="fas fa-file-pdf"></i>
+                        Download Resume (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section id="testimonials" class="testimonials section" aria-label="Testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">03.</span>
+                        Testimonials
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <!-- Testimonial Slider -->
+                <div class="testimonial-slider">
+                    <div class="slider-track" id="sliderTrack">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Rathana delivered exceptional work on our project. His attention 
+                                to detail and problem-solving skills were instrumental in 
+                                exceeding our expectations."
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <img src="assets/images/testimonials/client1.jpg" 
+                                     alt="Sarah Johnson" 
+                                     class="author-avatar"
+                                     loading="lazy">
+                                <div class="author-info">
+                                    <strong class="author-name">Brak Rathana</strong>
+                                    <span class="author-role">Product Manager @ TechCorp</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Working with rathana was a game-changer for our startup. 
+                                He not only delivered excellent code but also provided 
+                                valuable insights that improved our product."
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <img src="assets/images/testimonials/client2.jpg" 
+                                     alt="Michael Chen" 
+                                     class="author-avatar"
+                                     loading="lazy">
+                                <div class="author-info">
+                                    <strong class="author-name">Brak Rathana</strong>
+                                    <span class="author-role">CEO @ StartupXYZ</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Brak Rathana expertise in React and performance optimization 
+                                helped us achieve 40% faster load times. His professionalism 
+                                and communication were outstanding."
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <img src="pic.jpg" 
+                                     alt="Emily Rodriguez" 
+                                     class="author-avatar"
+                                     loading="lazy">
+                                <div class="author-info">
+                                    <strong class="author-name">Emily Rodriguez</strong>
+                                    <span class="author-role">CTO @ InnovateLabs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="prevBtn" aria-label="Previous testimonial">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="slider-dots" role="tablist">
+                            <button class="dot active" data-slide="0" role="tab" aria-label="Go to slide 1" aria-selected="true"></button>
+                            <button class="dot" data-slide="1" role="tab" aria-label="Go to slide 2" aria-selected="false"></button>
+                            <button class="dot" data-slide="2" role="tab" aria-label="Go to slide 3" aria-selected="false"></button>
+                        </div>
+                        <button class="slider-btn next" id="nextBtn" aria-label="Next testimonial">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section id="contact" class="contact section" aria-label="Contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-number">04.</span>
+                        Get In Touch
+                    </h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <!-- Left: Contact Info -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Location</h3>
+                                <p class="contact-text">Preak Takong, songkat Preak Tasek, Chhang Chroy chongva, Phone penh</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Email</h3>
+                                <p class="contact-text">
+                                    <a href="mailto:hello@johndoe.dev">brakrathana17@gmail.com</a>
+                                </p>
+                                <button class="copy-email" data-email="hello@johndoe.dev" aria-label="Copy email to clipboard">
+                                    <i class="fas fa-copy" aria-hidden="true"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Phone</h3>
+                                <p class="contact-text">
+                                    <a href="tel:+14155551234">0969659090</a>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Links -->
+                        <div class="contact-social">
+                            <h3 class="social-title">Connect with me</h3>
+                            <div class="social-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://codepen.io" target="_blank" rel="noopener noreferrer" aria-label="CodePen">
+                                    <i class="fab fa-codepen"></i>
+                                </a>
+                                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">
+                                    <i class="fab fa-dribbble"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name *</label>
+                                <input type="text" 
+                                       id="name" 
+                                       name="name" 
+                                       class="form-input" 
+                                       placeholder="Your name" 
+                                       required
+                                       aria-required="true">
+                                <div class="form-error" id="nameError" role="alert"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" 
+                                       id="email" 
+                                       name="email" 
+                                       class="form-input" 
+                                       placeholder="your@email.com" 
+                                       required
+                                       aria-required="true">
+                                <div class="form-error" id="emailError" role="alert"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" 
+                                       id="subject" 
+                                       name="subject" 
+                                       class="form-input" 
+                                       placeholder="What is this regarding?">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" 
+                                          name="message" 
+                                          class="form-textarea" 
+                                          rows="6" 
+                                          placeholder="Hello John, I would like to discuss..."
+                                          required
+                                          aria-required="true"></textarea>
+                                <div class="form-counter">
+                                    <span id="charCount">0</span>/500
+                                </div>
+                                <div class="form-error" id="messageError" role="alert"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span class="btn-text">Send Message</span>
+                                <div class="btn-loader" id="formLoader" hidden>
+                                    <div class="loader-dot"></div>
+                                    <div class="loader-dot"></div>
+                                    <div class="loader-dot"></div>
+                                </div>
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                            
+                            <div class="form-success" id="formSuccess" role="alert" hidden>
+                                <i class="fas fa-check-circle"></i>
+                                Message sent successfully! I'll get back to you soon.
+                            </div>
+                            
+                            <div class="form-error" id="formError" role="alert" hidden>
+                                <i class="fas fa-exclamation-circle"></i>
+                                Something went wrong. Please try again or email me directly.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo -->
+                <div class="footer-logo">
+                    <a href="#home" class="logo" aria-label="Home">
+                        <span class="logo-text">BR</span>
+                    </a>
+                </div>
+                
+                <!-- Quick Links -->
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <ul class="footer-nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#resume">Resume</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Social Links -->
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://codepen.io" target="_blank" rel="noopener noreferrer" aria-label="CodePen">
+                        <i class="fab fa-codepen"></i>
+                    </a>
+                </div>
+                
+                <!-- Back to Top -->
+                <button class="back-to-top" id="backToTop" aria-label="Back to top">
+                    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+                </button>
+                
+                <!-- Copyright -->
+                <div class="copyright">
+                    <p>&copy; <span id="currentYear"></span> Rathana. All rights reserved.</p>
+                    <p class="footer-note">Built with <i class="fas fa-heart" style="color: #f72585;"></i> and lots of ☕</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+    
+    <!-- Google Analytics (Optional) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXXXXXX-X"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-XXXXXXXXX-X');
+    </script>
+</body>
+</html>
